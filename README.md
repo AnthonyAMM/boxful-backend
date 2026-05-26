@@ -42,6 +42,8 @@ Aplicación disponible en:
 
 ```bash
 http://localhost:3000
+
+Primero ejecutar backend luego frontend
 ```
 
 ---
